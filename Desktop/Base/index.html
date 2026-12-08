@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Vintage Library</title>
+</head>
+<body>
+
+    <h1>Today's Assignment 2</h1>
+    <button class="btn">Change Mode</button>
+
+    <script>
+        let body = document.querySelector("body");
+        let heading = document.querySelector("h1");
+        let btn = document.querySelector(".btn");
+
+        function changeMode() {
+            body.style.backgroundColor = "black";
+            heading.style.color = "white";
+            btn.addEventListener("click", function () {
+           
+});
+        }
+
+        btn.addEventListener("click", changeMode);
+    </script>
+
+</body>
+</html>
